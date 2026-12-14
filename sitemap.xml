@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://mhbrand-angoori.example.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://mhbrand-angoori.example.com/about.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mhbrand-angoori.example.com/products.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://mhbrand-angoori.example.com/order.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://mhbrand-angoori.example.com/quick-order.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mhbrand-angoori.example.com/bulk-order.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://mhbrand-angoori.example.com/sample.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mhbrand-angoori.example.com/locations.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mhbrand-angoori.example.com/gallery.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mhbrand-angoori.example.com/contact.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+</urlset>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Now | Buy Angoori Atta Online | MH BRAND Wholesale</title>
+  <meta name="description" content="Place your order for premium Angoori Atta and Samnak Atta. Select quantity in KG, share contact details and we will confirm via WhatsApp. Delhi NCR delivery available.">
+  <link rel="canonical" href="https://mhbrand-angoori.example.com/order.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo"><div class="logo-icon">MH</div><div class="logo-text"><strong>MH BRAND</strong><span>Angoori Atta</span></div></a>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+      <nav class="main-nav"><ul>
+        <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li><li><a href="order.html" class="active">Order</a></li>
+        <li><a href="bulk-order.html">Bulk</a></li><li><a href="gallery.html">Gallery</a></li>
+        <li><a href="locations.html">Areas</a></li><li><a href="contact.html">Contact</a></li>
+        <li><a href="quick-order.html" class="nav-cta">Quick Order</a></li>
+      </ul></nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Order Now</div>
+    <h1>Place Your Order</h1>
+    <p>Fill the form below. Our team will confirm pricing and delivery on WhatsApp.</p>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="form-card">
+        <div class="form-message" id="orderMsg"></div>
+        <form data-form="order">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" required placeholder="Your name">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone / WhatsApp *</label>
+              <input type="tel" id="phone" name="phone" required placeholder="+91 XXXXX XXXXX">
+            </div>
+            <div class="form-group">
+              <label for="email">Email (optional)</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="product">Product *</label>
+            <select id="product" name="product" required>
+              <option value="">Select product</option>
+              <option value="angoori">Angoori Atta (Premium Sprouted Wheat Flour)</option>
+              <option value="samnak">Samnak Atta</option>
+              <option value="both">Both / Mixed Order</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="quantity">Quantity (KG) *</label>
+              <select id="quantity" name="quantity" required class="qty-select">
+                <option value="">Select quantity</option>
+                <option value="5">5 KG</option>
+                <option value="10">10 KG</option>
+                <option value="25">25 KG</option>
+                <option value="50">50 KG</option>
+                <option value="100">100 KG</option>
+                <option value="200">200+ KG (Bulk)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="city">City / Area *</label>
+              <input type="text" id="city" name="city" required placeholder="e.g. Gurugram, Noida, Delhi">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="address">Delivery Address / Landmark</label>
+            <textarea id="address" name="address" rows="3" placeholder="Full address or preferred pickup point"></textarea>
+          </div>
+          <div class="form-group">
+            <label for="notes">Additional Notes</label>
+            <textarea id="notes" name="notes" rows="2" placeholder="Any special requirement or preferred delivery time"></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold" style="width:100%;">Submit Order Request</button>
+        </form>
+        <p style="text-align:center;margin-top:1.5rem;color:var(--muted);font-size:0.9rem;">
+          Prefer instant confirmation? 
+          <a href="javascript:void(0)" onclick="openWhatsApp('Hello, I want to place an order for Angoori Atta.')" style="color:var(--gold);font-weight:600;">Order via WhatsApp</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <h2>Need Help Choosing?</h2>
+    <p>Call or WhatsApp us for guidance on quantity, pricing and delivery options.</p>
+    <a href="tel:+917042739754" class="btn btn-gold">Call +91 70427 39754</a>
+    <a href="javascript:void(0)" onclick="openWhatsApp()" class="btn btn-whatsapp" style="margin-left:0.75rem;">WhatsApp</a>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo"><div class="logo-icon">MH</div><div class="logo-text"><strong>MH BRAND</strong><span>Angoori Atta</span></div></div></div>
+      <div class="footer-col footer-contact"><h4>Contact</h4><p>📞 +91 70427 39754</p><p>📍 Delhi NCR</p></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 MH BRAND</p></div>
+  </footer>
+  <a href="javascript:void(0)" onclick="openWhatsApp()" class="whatsapp-float">💬</a>
+  <script src="js/main.js"></script>
+</body>
+</html>

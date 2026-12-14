@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quick Order via WhatsApp | MH BRAND Angoori Atta</title>
+  <meta name="description" content="Fastest way to order Angoori Atta – open WhatsApp and send your requirement. Instant response from MH BRAND team. Delhi NCR wholesale.">
+  <link rel="canonical" href="https://mhbrand-angoori.example.com/quick-order.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo"><div class="logo-icon">MH</div><div class="logo-text"><strong>MH BRAND</strong><span>Angoori Atta</span></div></a>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+      <nav class="main-nav"><ul>
+        <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li><li><a href="order.html">Order</a></li>
+        <li><a href="bulk-order.html">Bulk</a></li><li><a href="gallery.html">Gallery</a></li>
+        <li><a href="locations.html">Areas</a></li><li><a href="contact.html">Contact</a></li>
+        <li><a href="quick-order.html" class="nav-cta active">Quick Order</a></li>
+      </ul></nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Quick Order</div>
+    <h1>Quick WhatsApp Order</h1>
+    <p>The fastest way to get pricing and place your order.</p>
+  </section>
+
+  <section class="section">
+    <div class="container" style="max-width:700px;text-align:center;">
+      <div class="feature-card" style="padding:3rem 2rem;">
+        <div class="feature-icon" style="font-size:3rem;width:90px;height:90px;">💬</div>
+        <h2 style="margin-bottom:1rem;">Order in 30 Seconds</h2>
+        <p style="margin-bottom:2rem;color:var(--muted);">Click the button below. WhatsApp will open with a pre-filled message. Just add your quantity and location – we reply quickly.</p>
+        
+        <a href="javascript:void(0)" onclick="openWhatsApp('Hello MH BRAND,\nI want to order Angoori Atta.\nQuantity: ___ KG\nLocation: _____\nPlease share rate and availability.')" class="btn btn-whatsapp" style="font-size:1.1rem;padding:1.1rem 2.5rem;">
+          Open WhatsApp Order
+        </a>
+
+        <div style="margin-top:2.5rem;padding-top:2rem;border-top:1px solid #eee;">
+          <p style="font-weight:600;margin-bottom:0.75rem;">Or choose a ready message:</p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;justify-content:center;">
+            <a href="javascript:void(0)" onclick="openWhatsApp('I need 25 KG Angoori Atta. Please share price and delivery for my area.')" class="btn btn-outline" style="font-size:0.85rem;">25 KG Angoori</a>
+            <a href="javascript:void(0)" onclick="openWhatsApp('I need 50 KG Angoori Atta for my sweet shop. Wholesale rate please.')" class="btn btn-outline" style="font-size:0.85rem;">50 KG Wholesale</a>
+            <a href="javascript:void(0)" onclick="openWhatsApp('I want to order Samnak Atta. Please guide me on quantity and price.')" class="btn btn-outline" style="font-size:0.85rem;">Samnak Atta</a>
+            <a href="javascript:void(0)" onclick="openWhatsApp('Bulk enquiry: I need regular supply of Angoori Atta. Please contact me.')" class="btn btn-outline" style="font-size:0.85rem;">Regular Supply</a>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:2.5rem;">
+        <p style="color:var(--muted);">Prefer a full form? <a href="order.html" style="color:var(--gold);font-weight:600;">Use Order Form</a> or <a href="bulk-order.html" style="color:var(--gold);font-weight:600;">Bulk Enquiry</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Why WhatsApp?</span>
+        <h2>Instant & Personal</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card" style="background:#1a1a1a;"><h3 style="color:var(--gold);">Fast Reply</h3><p style="color:rgba(248,244,236,0.7);">Most enquiries answered within minutes during business hours.</p></div>
+        <div class="feature-card" style="background:#1a1a1a;"><h3 style="color:var(--gold);">Photo Confirmation</h3><p style="color:rgba(248,244,236,0.7);">We can share current stock and packaging photos instantly.</p></div>
+        <div class="feature-card" style="background:#1a1a1a;"><h3 style="color:var(--gold);">Easy Follow-up</h3><p style="color:rgba(248,244,236,0.7);">Keep the chat open for delivery updates and future orders.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo"><div class="logo-icon">MH</div><div class="logo-text"><strong>MH BRAND</strong><span>Angoori Atta</span></div></div></div>
+      <div class="footer-col footer-contact"><h4>Direct Line</h4><p>📞 <a href="tel:+917042739754">+91 70427 39754</a></p></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 MH BRAND</p></div>
+  </footer>
+  <a href="javascript:void(0)" onclick="openWhatsApp()" class="whatsapp-float">💬</a>
+  <script src="js/main.js"></script>
+</body>
+</html>
